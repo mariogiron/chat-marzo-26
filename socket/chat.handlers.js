@@ -8,7 +8,7 @@ export function registerChatHandlers(io, socket) {
     // Mensaje de nuevo cliente conectado
     socket.broadcast.emit(EVENTS.CHAT_MESSAGE_SERVER, {
         name: 'INFO',
-        message: 'Se ha conectado un nuevo cliente'
+        message: '🥳 Se ha conectado un nuevo cliente'
     });
 
     socket.on(EVENTS.DISCONNECT, () => {
